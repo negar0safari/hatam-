@@ -1,0 +1,765 @@
+/* =====================================================
+   HATAM AGRO - MOBILE RESPONSIVE
+   فقط برای موبایل و تبلت - دسکتاپ دست نخورده می‌مونه
+===================================================== */
+
+/* ===== تبلت: 768px - 1024px ===== */
+@media (max-width: 1024px) and (min-width: 769px) {
+
+  /* هدر */
+  header {
+    width: 95%;
+    top: 10px;
+  }
+
+  header .container {
+    padding: 10px 16px;
+    gap: 10px;
+  }
+
+  header .header-left {
+    gap: 16px;
+  }
+
+  nav {
+    gap: 1rem;
+  }
+
+  nav a {
+    font-size: 0.85rem;
+  }
+
+  /* اسلایدر */
+  .slider-section {
+    margin-top: 110px;
+  }
+
+  .slider {
+    height: 400px;
+  }
+
+  .overlay h3 {
+    font-size: 1.4rem;
+    line-height: 1.5;
+  }
+
+  /* آمار */
+  .stats-row {
+    flex-wrap: wrap;
+  }
+
+  .stat-item {
+    width: calc(50% - 20px);
+  }
+
+  /* همایش‌ها */
+  .button-h {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  /* کارت‌ها */
+  .product-card {
+    min-width: calc(50% - 1rem);
+  }
+
+  /* فوتر */
+  .footer {
+    flex-wrap: wrap;
+    gap: 24px;
+    padding: 20px;
+  }
+
+  .footer ul {
+    width: calc(50% - 12px);
+  }
+}
+
+/* ===== موبایل: زیر 768px ===== */
+@media (max-width: 768px) {
+
+  /* ---- HEADER ---- */
+  header {
+    top: 8px;
+    width: 94%;
+    border-radius: 12px;
+    margin-top: 0;
+  }
+
+  header .container {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 14px;
+    gap: 0;
+    flex-wrap: nowrap;
+  }
+
+  .header-left {
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    flex: unset;
+  }
+
+  .header-left img {
+    max-height: 38px;
+  }
+
+  /* مخفی کردن منو در موبایل */
+  .header-left nav {
+    display: none;
+  }
+
+  .header-right {
+    flex: unset;
+    gap: 10px;
+  }
+
+  /* ---- SLIDER SECTION ---- */
+  .slider-section {
+    margin-top: 80px;
+    margin-bottom: 20px;
+  }
+
+  .slider {
+    height: 260px;
+    gap: 6px;
+    border-radius: 14px;
+  }
+
+  .slide {
+    border-radius: 10px;
+  }
+
+  .slide.active {
+    flex: 4;
+  }
+
+  .overlay {
+    padding: 16px 14px;
+  }
+
+  .overlay h3 {
+    font-size: 1rem;
+    line-height: 1.5;
+    margin-bottom: 10px;
+  }
+
+  .overlay p {
+    font-size: 0.78rem;
+    line-height: 1.6;
+    margin-bottom: 14px;
+  }
+
+  .overlay-buttons {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .btn-primary,
+  .btn-outline {
+    padding: 8px 16px;
+    font-size: 0.78rem;
+    text-align: center;
+  }
+
+  /* ---- STATS ---- */
+  .stats-section {
+    margin-top: 20px;
+    margin-bottom: 30px;
+  }
+
+  .stats-container {
+    width: 94%;
+  }
+
+  .stats-row {
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 20px 12px;
+    gap: 0;
+  }
+
+  .stat-item {
+    width: 50%;
+    padding: 14px 8px;
+    position: relative;
+  }
+
+  /* خطوط جداکننده موبایل */
+  .stat-item:not(:last-child)::after {
+    display: none;
+  }
+
+  /* خط پایین برای ردیف اول */
+  .stat-item:nth-child(1),
+  .stat-item:nth-child(2) {
+    border-bottom: 1px solid rgba(30, 58, 111, 0.2);
+  }
+
+  /* خط وسط عمودی */
+  .stat-item:nth-child(odd) {
+    border-left: 1px solid rgba(30, 58, 111, 0.2);
+  }
+
+  .stat-number {
+    font-size: 1.8rem;
+  }
+
+  .stat-title {
+    font-size: 0.82rem;
+  }
+
+  /* ---- DIVIDER ---- */
+  .divider-container {
+    margin: 10px 0;
+  }
+
+  /* ---- همایش‌ها ---- */
+  .section-h {
+    padding: 28px 16px 40px;
+  }
+
+  .text1 {
+    font-size: 0.82rem;
+  }
+
+  .text2 {
+    font-size: 1.2rem;
+    line-height: 1.7;
+    margin-bottom: 24px;
+  }
+
+  .button-h {
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    margin-bottom: 28px;
+  }
+
+  .button-h button {
+    width: 100%;
+    padding: 10px 16px;
+    font-size: 0.85rem;
+    border-radius: 10px;
+  }
+
+  .antalia {
+    border-radius: 20px;
+  }
+
+  .page-inner {
+    flex-direction: column;
+    padding: 24px 0;
+    gap: 0;
+  }
+
+  .info-side {
+    width: 100%;
+    padding: 0 18px 20px;
+    text-align: right;
+  }
+
+  .info-side h1 {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    margin-bottom: 14px;
+    border-right: 4px solid #2c7ab1;
+    padding-right: 12px;
+  }
+
+  .info-side p {
+    font-size: 0.82rem;
+    line-height: 1.9;
+    margin-bottom: 20px;
+  }
+
+  .btn-continue {
+    width: 100%;
+    justify-content: center;
+    padding: 10px;
+    font-size: 0.85rem;
+  }
+
+  .image-side {
+    width: 100%;
+    padding: 0 18px;
+  }
+
+  .image-side img {
+    max-width: 100%;
+    max-height: none;
+    height: auto;
+    aspect-ratio: 4/3;
+    border-radius: 16px;
+  }
+
+  /* ---- حوزه فعالیت ---- */
+  .fauliat {
+    margin-top: 20px;
+    padding: 0 16px;
+  }
+
+  .fauliat h4 {
+    font-size: 0.82rem;
+  }
+
+  .fauliat h1 {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-top: 10px;
+  }
+
+  /* ---- اسلایدر حوزه فعالیت ---- */
+  .hatam-coverflow {
+    padding: 30px 0;
+  }
+
+  .hatam-coverflow-slider {
+    height: 240px;
+  }
+
+  .hatam-coverflow-slide.active {
+    width: 88%;
+    height: 200px;
+  }
+
+  .hatam-coverflow-slide.left,
+  .hatam-coverflow-slide.right,
+  .hatam-coverflow-slide.hidden-left,
+  .hatam-coverflow-slide.hidden-right {
+    display: none;
+  }
+
+  .hatam-pagination {
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+
+  .hatam-dot {
+    width: 10px;
+    height: 10px;
+  }
+
+  .hatam-dot::before {
+    width: 24px;
+  }
+
+  /* ---- فرایند همکاری ---- */
+  .hamkary {
+    padding: 24px 16px 16px;
+  }
+
+  .hamkary h4 {
+    font-size: 0.82rem;
+  }
+
+  .hamkary h1 {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-top: 10px;
+  }
+
+  .hamkary p {
+    font-size: 0.82rem;
+    margin-top: 12px;
+  }
+
+  .container-hamkary {
+    padding: 16px;
+  }
+
+  /* عکس اول، متن بعد */
+  .content-wrapper {
+    flex-direction: column-reverse;
+    gap: 20px;
+  }
+
+  .text-content {
+    width: 100%;
+  }
+
+  .process {
+    width: 100%;
+  }
+
+  .process img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+  }
+
+  .container-hamkary h4 {
+    font-size: 0.78rem;
+    margin-top: 16px;
+  }
+
+  .container-hamkary h1 {
+    font-size: 1rem;
+    margin-top: 6px;
+    margin-bottom: 6px;
+  }
+
+  .container-hamkary p {
+    font-size: 0.82rem;
+    line-height: 1.8;
+  }
+
+  .btn-hamkary {
+    width: 100%;
+    height: auto;
+    padding: 12px;
+    font-size: 0.9rem;
+    margin-top: 16px;
+    border: none;
+    cursor: pointer;
+  }
+
+  /* ---- تجربه مشتریان ---- */
+  .moshtarian {
+    padding: 24px 16px 12px;
+  }
+
+  .moshtarian h4 {
+    font-size: 0.82rem;
+    margin-top: 16px;
+    margin-bottom: 10px;
+  }
+
+  .moshtarian h1 {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 10px;
+  }
+
+  .moshtarian p {
+    font-size: 0.82rem;
+  }
+
+  .experience-section {
+    width: 94%;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 20px 0;
+  }
+
+  .container-first {
+    border-radius: 20px;
+    padding: 24px 20px;
+    min-height: unset;
+  }
+
+  .container-first h1 {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    margin-top: 20px;
+    margin-bottom: 16px;
+  }
+
+  .container-first p {
+    font-size: 0.82rem;
+    line-height: 1.9;
+  }
+
+  .container-first button {
+    width: 100%;
+    height: auto;
+    padding: 12px;
+    font-size: 0.85rem;
+    margin-top: 24px;
+  }
+
+  .icon-circle {
+    width: 40px;
+    height: 40px;
+  }
+
+  .left-cards {
+    gap: 14px;
+  }
+
+  .top-cards {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .small-card {
+    width: 100%;
+    padding: 20px;
+    border-radius: 20px;
+    min-height: unset;
+  }
+
+  .small-card h3 {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-top: 16px;
+    margin-bottom: 10px;
+  }
+
+  .small-card p {
+    font-size: 0.82rem;
+    line-height: 1.8;
+  }
+
+  .icon-second {
+    width: 38px;
+    height: 38px;
+  }
+
+  .large-card {
+    border-radius: 20px;
+    padding: 20px;
+    min-height: unset;
+  }
+
+  .large-card h2 {
+    font-size: 1.05rem;
+    margin-top: 16px;
+    margin-bottom: 10px;
+  }
+
+  .large-card p {
+    font-size: 0.82rem;
+    line-height: 1.8;
+  }
+
+  /* ---- مقالات ---- */
+  .maqalat {
+    padding: 24px 16px 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .maqalat h4 {
+    font-size: 0.82rem;
+    margin-top: 0;
+    margin-bottom: 6px;
+  }
+
+  .maqalat h1 {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    text-align: center;
+    margin-bottom: 10px;
+  }
+
+  .maqalat button {
+    margin: 0 auto;
+    width: 140px;
+    height: auto;
+    padding: 10px 16px;
+    font-size: 0.85rem;
+  }
+
+  /* ---- اسلایدر کارت‌ها ---- */
+  .slider-box {
+    padding: 0 16px;
+    margin-bottom: 30px;
+  }
+
+  .button-group {
+    justify-content: flex-start;
+    margin-bottom: 14px;
+  }
+
+  .nav-btn {
+    width: 38px;
+    height: 38px;
+    font-size: 1.1rem;
+  }
+
+  .cards-track {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    border-radius: 20px;
+  }
+
+  .cards-track::-webkit-scrollbar {
+    display: none;
+  }
+
+  .cards-row {
+    flex-wrap: nowrap;
+    gap: 14px;
+  }
+
+  .product-card {
+    min-width: 190px;
+    max-width: 190px;
+    flex-shrink: 0;
+    height: auto;
+    border-radius: 24px;
+  }
+
+  .card-image {
+    height: 130px;
+    border-radius: 24px 24px 0 0;
+  }
+
+  .card-text {
+    padding: 12px;
+  }
+
+  .card-title {
+    font-size: 0.85rem;
+  }
+
+  .card-description {
+    font-size: 0.76rem;
+  }
+
+  /* ---- نقشه ایران ---- */
+  .iran-text {
+    padding: 24px 16px 12px;
+  }
+
+  .iran-text h4 {
+    font-size: 0.82rem;
+    margin-top: 0;
+    margin-bottom: 12px;
+  }
+
+  .iran-text h1 {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    margin-bottom: 14px;
+  }
+
+  .iran-text p {
+    font-size: 0.82rem;
+    line-height: 1.9;
+    margin: 0 0 30px 0;
+  }
+
+  .map {
+    padding: 0 12px;
+    min-height: unset;
+  }
+
+  .map svg {
+    width: 100%;
+    max-width: 100%;
+    min-width: unset;
+    box-shadow: none;
+    border-radius: 0;
+  }
+
+  /* ---- پری‌فوتر ---- */
+  .p-footer {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 24px 16px 16px;
+    gap: 14px;
+  }
+
+  .p-footer img {
+    height: 50px;
+    width: auto;
+  }
+
+  .p-footer p {
+    font-size: 0.82rem;
+    line-height: 1.9;
+  }
+
+  /* ---- فوتر اصلی ---- */
+  .footer {
+    flex-direction: column;
+    gap: 0;
+    padding: 16px;
+  }
+
+  .footer ul {
+    width: 100%;
+    margin: 0 !important;
+    padding: 16px 0;
+    border-bottom: 1px solid rgba(0,0,0,0.08);
+  }
+
+  .footer ul:last-child {
+    border-bottom: none;
+  }
+
+  .footer h5 {
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+    color: #1a2c3e;
+  }
+
+  .footer li {
+    font-size: 0.82rem;
+    line-height: 1;
+    margin: 10px 0;
+  }
+
+  .f-four svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  /* مخفی کردن pagination اضافه */
+  .pagination {
+    display: none;
+  }
+}
+
+/* ===== موبایل خیلی کوچک: زیر 480px ===== */
+@media (max-width: 480px) {
+
+  header {
+    width: 96%;
+  }
+
+  .slider {
+    height: 220px;
+  }
+
+  .overlay h3 {
+    font-size: 0.9rem;
+  }
+
+  .overlay p {
+    display: none;
+  }
+
+  .stat-number {
+    font-size: 1.6rem;
+  }
+
+  .stat-title {
+    font-size: 0.76rem;
+  }
+
+  .product-card {
+    min-width: 165px;
+    max-width: 165px;
+  }
+
+  .card-image {
+    height: 110px;
+  }
+
+  .container-first h1 {
+    font-size: 1rem;
+  }
+
+  .small-card h3 {
+    font-size: 0.88rem;
+  }
+
+  .large-card h2 {
+    font-size: 0.95rem;
+  }
+
+  .hatam-coverflow-slide.active {
+    height: 180px;
+  }
+}
